@@ -1,0 +1,24 @@
+{
+	"name": "chayan/recipe",
+	"description": "",
+	"type": "library",
+	"version": "1.0",
+	"license": "proprietary",
+	"require": {},
+	"autoload": {
+		"psr-4": {
+			"Chayan\\Recipe\\": "src/",
+			"Chayan\\Recipe\\Tests\\": "tests/",
+			"Chayan\\Recipe\\Database\\Factories\\": "database/factories/",
+			"Chayan\\Recipe\\Database\\Seeders\\": "database/seeders/"
+		}
+	},
+	"minimum-stability": "stable",
+	"extra": {
+		"laravel": {
+			"providers": [
+				"Chayan\\Recipe\\Providers\\RecipeServiceProvider"
+			]
+		}
+	}
+}
